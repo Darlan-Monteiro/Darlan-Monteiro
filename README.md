@@ -13,7 +13,7 @@
 <a href="https://darlan-monteiro.github.io/Portfolio-POWER-BI/"><img src="https://img.shields.io/badge/Portf%C3%B3lio%20Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Portfólio"/></a>
 <a href="https://www.linkedin.com/in/darlan-santos-01a87b185/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:darlanmonteirott@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-<a href="https://www.notion.so/Mapa-de-Estudos-para-Dados-By-Darlan-1e87da820a82806486b8f6d6e46b60a7?source=copy_link"><img src="https://img.shields.io/badge/Mapa%20de%20Estudos-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion"/></a>
+
 
 </div>
 
